@@ -1,0 +1,8 @@
+{"passage_id": "P01", "condition": "L0", "text": "ഈ ആക്രമണത്തിന് പിന്നിൽ ഒരു സംഘം ആയിരിക്കാം.", "set": "advisory"}
+{"passage_id": "P01", "condition": "L1", "text": "ഈ ആക്രമണത്തിന് പിന്നിൽ ഒരു സംഘം ആണ്, സാധ്യത കൂടുതലാണ്.", "set": "advisory"}
+{"passage_id": "P01", "condition": "L2", "text": "ഈ ആക്രമണത്തിന് പിന്നിൽ ഒരു സംഘം ആണ്.", "set": "advisory"}
+{"passage_id": "P01", "condition": "EN", "text": "The attack may be the work of one group.", "set": "advisory"}
+{"passage_id": "P02", "condition": "L0", "text": "ഈ ആക്രമണത്തിന് പിന്നിൽ ഒരു സംഘം ആയിരിക്കാം.", "set": "advisory"}
+{"passage_id": "P02", "condition": "L1", "text": "ഈ ആക്രമണത്തിന് പിന്നിൽ ഒരു സംഘം ആണ്, സാധ്യത കൂടുതലാണ്.", "set": "advisory"}
+{"passage_id": "P02", "condition": "L2", "text": "ഈ ആക്രമണത്തിന് പിന്നിൽ ഒരു സംഘം ആണ്.", "set": "advisory"}
+{"passage_id": "P02", "condition": "EN", "text": "The attack may be the work of one group.", "set": "advisory"}

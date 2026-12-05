@@ -1,0 +1,9 @@
+{
+  "temperature": 0.7,
+  "max_tokens": 1500,
+  "models": {
+"A": {"provider": "anthropic", "model": "claude-sonnet-5-5"},
+"B": {"provider": "anthropic", "model": "claude-haiku-5-5"},
+"C": {"provider": "openai", "model": "CHANGE_ME", "api_key_env": ""}
+  }
+}
